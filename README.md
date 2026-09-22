@@ -3,7 +3,7 @@
 Hello! I'm a **Penultimate Computer Science Undergraduate @ National University of Singapore (NUS) specialising in Software Engineering** with a strong interest and experience in developing and deploying impactful **full-stack web applications**!
 
 ### 📌 Currently
-💼 **Looking for a 3–6 month internship in 2027**
+**Looking for a 3–6 month internship in 2027**
 
 ### 👨‍💻 My interests:
 
