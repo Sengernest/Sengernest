@@ -19,7 +19,3 @@ Hello! I'm a **Penultimate Computer Science Undergraduate @ National University 
 * **[MealShark](https://github.com/Sengernest/MealShark-Frontend.git)** — A full-stack nutrition and meal planning web application built to help users calculate their nutrition goals, create recipes and meal plans, and track their daily nutritional food intake. 
 
   > React + Vite • TypeScript • TanStack Query • Material UI • Node.js • Express • PostgreSQL • Drizzle ORM • Zod
-
-* **[NUS Lifters](https://github.com/Sengernest/NUS-Lifters-Frontend.git)** — A full-stack web forum application that allows users to register accounts, create fitness and gym-related topics, posts and comments as well as interact through likes.
-
-  > React + Vite • TypeScript • Material UI • Axios • Go • SQLite
